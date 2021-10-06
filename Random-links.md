@@ -1,0 +1,6 @@
+- https://www.reddit.com/r/nim/comments/pti32g/comment/hdwxzaq/?utm_source=share&utm_medium=web2x&context=3
+- https://irclogs.nim-lang.org/29-09-2021.html#13:11:16
+- https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=1494&context=sis_research
+- https://www.cs.cmu.edu/~ckaestne/pdf/tse17-refactoringifdef.pdf
+- https://ruche-home.net/program/boost/wave#hooks-member-expanded-macro
+- http://mbeddr.com/files/tomassettiratiu-extractingvariabilityfromcandliftingittombeddr.pdf
